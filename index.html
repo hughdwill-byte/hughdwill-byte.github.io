@@ -434,6 +434,24 @@ const P=[
   chips:["Python","NumPy","Information theory","Monte-Carlo"],
   result:"The entropy-probe strategy cracks the code within 4 attempts about 66% of the time — roughly double the ~42% you get from guessing only still-possible codes.",
   links:[{t:"View code",u:"https://github.com/hughdwill-byte/NBA2K-Vault-Cracker"}]},
+
+ {cat:"software",sort:20261128,date:"Personal · 2026 (in progress)",title:"AI World Governance Simulator",ctx:"Personal project · Individual",grp:"Individual",
+  tags:[{t:"AI build",cls:"ai"}],
+  glyph:"🌐",fn:"TypeScript · MapLibre",
+  desc:"An agent-based world-governance simulator: 197 leaders — one per country — govern a real-data Earth month by month. Each leader is driven by an <strong>LLM</strong> (with a fast rule-based fallback) and answers only to its own population; nothing scripts it to be peaceful or aggressive. Every decision, briefing and outcome is saved so a run can be replayed, branched and compared.",
+  role:"Sole builder (AI-assisted): a deterministic TypeScript simulation engine (economy, war, diplomacy, regime change) plus a MapLibre map viewer with a timeline, per-country charts and side-by-side run comparison.",
+  chips:["TypeScript","Agent-based sim","LLM agents","MapLibre","Vite","Determinism"],
+  result:"Work in progress: a deterministic 24-month, 197-country engine with a live map viewer — borders redraw as states annex, break away or collapse, and each leader's incentives, briefings and decisions are fully inspectable.",
+  links:[{t:"Live demo",u:"https://hughdwill-byte.github.io/Worldleaders/"},{t:"View code",u:"https://github.com/hughdwill-byte/Worldleaders"}]},
+
+ {cat:"software",sort:20261022,date:"Personal · 2026",title:"Math Notes — Equation Notebook",ctx:"Personal project · Individual",grp:"Individual",
+  tags:[{t:"AI build",cls:"ai"}],
+  glyph:"∑",fn:"HTML · CSS · JS",
+  desc:"An equations-only notebook that works like a Word document in the browser: every line is an equation you type naturally — <code>/</code> makes a fraction, <code>^</code> a power, <code>_</code> a subscript, plus <code>sqrt</code>, <code>pi</code>, <code>\\alpha</code> and more. It remembers variables top-to-bottom, carries units through the working, and solves for unknowns.",
+  role:"Sole builder (AI-assisted): a live equation editor and calculator engine — variable tracking, unit algebra, one-unknown solving, matrices and paste-from-Excel/Word variable tables — in plain HTML/CSS/JS.",
+  chips:["JavaScript","Equation editor","Unit algebra","Word export","GitHub Pages"],
+  result:"Working app: type maths naturally and it fills in known variables, solves for unknowns, carries units through each step, and copies back into Word as native equations.",
+  links:[{t:"Live demo",u:"https://hughdwill-byte.github.io/Math-Notes/"},{t:"View code",u:"https://github.com/hughdwill-byte/Math-Notes"}]},
 ];
 // Show projects newest-first (by sort = YYYYMMDD).
 P.sort((a,b)=>(b.sort||0)-(a.sort||0));
