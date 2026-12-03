@@ -294,7 +294,7 @@ const P=[
   chips:["Renewable energy","Requirements","Concept screening","CAD"],
   result:"Screened 16 concepts to a single solution: an MPPT solar generator in a fireproof ACP enclosure meeting flood, heat and emissions constraints.",links:[]},
 
- {cat:"software",img:"afp-willow.png",date:"Apple Foundation Program · 2026",sort:20260808,title:"Willow — Shared Free-Time Calendar",ctx:"Apple Foundation Program · Team of 5 (Factory Default)",grp:"Group",
+ {cat:"software",top:1,img:"afp-willow.png",date:"Apple Foundation Program · 2026",sort:20260808,title:"Willow — Shared Free-Time Calendar",ctx:"Apple Foundation Program · Team of 5 (Factory Default)",grp:"Group",
   tags:[{t:"Apple Foundation",cls:"afp"},{t:"★ Original",cls:"star"}],
   desc:"A shared iOS calendar that finds the free time busy couples already have — instead of showing what's <em>on</em>, Willow shows what <em>isn't</em>, and nudges you when you're both free. Designed, prototyped and pitched by a team of five in <strong>Apple's Foundation Program</strong>.",
   role:"My role: one of the five-person team through the full Challenge Based Learning cycle — problem research, design-thinking and the SwiftUI prototype.",
@@ -461,7 +461,8 @@ const P=[
 // Ordered for an aerospace employer: aerospace first, then mechanical, then
 // software — each group newest-first (sort = YYYYMMDD).
 const CAT_RANK={aero:0,mech:1,software:2};
-P.sort((a,b)=>(CAT_RANK[a.cat]-CAT_RANK[b.cat])||((b.sort||0)-(a.sort||0)));
+// Featured cards (top:1) lead; then aerospace, mechanical, software; newest-first within each.
+P.sort((a,b)=>((b.top||0)-(a.top||0))||(CAT_RANK[a.cat]-CAT_RANK[b.cat])||((b.sort||0)-(a.sort||0)));
 
 function cardHTML(p){
   const badge = `<span class="badge ${p.grp==='Group'?'group':'indiv'}">${p.grp}</span>`
